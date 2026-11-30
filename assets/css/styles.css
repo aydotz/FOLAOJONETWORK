@@ -4,3 +4,4 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 .founder-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2}.portrait-caption{z-index:3}
 .founder-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2}.portrait-caption{z-index:3}
+.gallery-poster-tile{background:#21152d}.gallery-poster{display:block;width:100%;height:100%;object-fit:contain}
