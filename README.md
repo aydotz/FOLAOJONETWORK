@@ -1,10 +1,10 @@
 # The Fola Ojo Network
 
-Standalone, static website for local preview. No backend, API, database, analytics, or form submission service is configured.
+Static, responsive website for local preview. No backend, database, analytics or message-transmission service is configured.
 
 ## Preview locally
 
-Open `index.html` in a browser, or run a local static server from this folder:
+Open `index.html` in a browser. If Python is installed, a static server can also be started from this folder:
 
 ```powershell
 python -m http.server 8000
@@ -12,10 +12,16 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Founder portraits
+## Images
 
-The submitted HEIC originals are retained in `assets/images/originals/`. Browser-compatible PNG copies are used on the Home and About pages; they preserve the full photo without cropping. The layout uses `object-fit: contain` to preserve the complete image proportions.
+Founder portraits are included as browser-compatible PNG copies. The submitted HEIC originals are preserved under `assets/images/originals/`. The supplied TPC 2026 poster is shown as conference artwork.
 
-## Content placeholders
+The supplied book promotional artwork, BOUESTI TechFest 1.0 poster and speaking photo are included. Selected youth and girl-child advocacy photos from the supplied materials appear in the Media gallery.
 
-Official vision and mission wording, full founder biography, and authentic conference photographs were not supplied. The pages identify those areas as placeholders. The August 2026 TPC edition and `#TPC2026`, the Mindshift theme “Rising Above,” and the supplied contact and social details are included.
+## Artwork still needed
+
+Authentic Mindshift Conference and mentorship photographs can be added when available. The supplied BOUESTI event is shown as a past engagement.
+
+## Content notes
+
+The mission and vision on the homepage and About page are clearly marked as drafts for approval. Founder education and experience details remain limited to the information supplied. The BOUESTI TechFest entry is presented as a past engagement; the historical speaker title is only reproduced in that event context, with general use pending confirmation. The contact form is frontend-only and does not transmit messages.
