@@ -12,9 +12,9 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Founder portrait
+## Founder portraits
 
-The portrait referenced by the project brief was not included in the available project files. To display it without editing, place the original image at `assets/images/founder.jpg`. The layout uses `object-fit: contain` to preserve the complete image proportions.
+The submitted HEIC originals are retained in `assets/images/originals/`. Browser-compatible PNG copies are used on the Home and About pages; they preserve the full photo without cropping. The layout uses `object-fit: contain` to preserve the complete image proportions.
 
 ## Content placeholders
 
